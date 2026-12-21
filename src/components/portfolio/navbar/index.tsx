@@ -21,7 +21,6 @@ export default function Navbar() {
         <Link
           key={`nav-item-${page.id}`}
           href={page.href}
-          legacyBehavior
           passHref
           prefetch
         >

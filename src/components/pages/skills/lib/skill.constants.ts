@@ -40,4 +40,7 @@ export enum SkillIds {
   webpack,
   vite,
   expo,
+  antd,
+  enzyme,
+  rtl,
 }

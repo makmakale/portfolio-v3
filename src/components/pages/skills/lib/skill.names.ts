@@ -40,4 +40,7 @@ export const skillNames = new Map<SkillIds, string>()
   .set(SkillIds.handlebars, "Handlebars")
   .set(SkillIds.vite, "Vite")
   .set(SkillIds.expo, "Expo")
-  .set(SkillIds.webpack, "Webpack");
+  .set(SkillIds.webpack, "Webpack")
+  .set(SkillIds.antd, "Ant Design")
+  .set(SkillIds.enzyme, "Enzyme")
+  .set(SkillIds.rtl, "React testing library");

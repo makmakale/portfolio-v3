@@ -18,14 +18,14 @@ export type SocialLinkType = {
 
 export const SOCIAL_LINKS: SocialLinkType[] = [
   {
-    title: "LinkedIn",
-    link: "https://www.linkedin.com/in/makmakale",
-    icon: FaLinkedinIn,
-  },
-  {
     title: "Telegram",
     link: "https://t.me/makmakale",
     icon: FaTelegramPlane,
+  },
+  {
+    title: "LinkedIn",
+    link: "https://www.linkedin.com/in/makmakale",
+    icon: FaLinkedinIn,
   },
   {
     title: "Viber",
@@ -36,11 +36,6 @@ export const SOCIAL_LINKS: SocialLinkType[] = [
     title: "Gmail",
     link: "mailto:makmakale87@gmail.com",
     icon: SiGmail,
-  },
-  {
-    title: "Discord",
-    link: "https://discordapp.com/users/1311274683563245601",
-    icon: FaDiscord,
   },
 ];
 

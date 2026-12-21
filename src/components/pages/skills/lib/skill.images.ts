@@ -37,6 +37,8 @@ import webpack from "@/assets/images/skills/webpack.png";
 import vite from "@/assets/images/skills/vite.svg";
 import jira from "@/assets/images/skills/jira.png";
 import expo from "@/assets/images/skills/expo-icon.svg";
+import antd from "@/assets/images/skills/antd.svg";
+import rtl from "@/assets/images/skills/rtl.png";
 
 export const skillImages = new Map<SkillIds, string>()
   .set(SkillIds.html, html.src)
@@ -78,4 +80,6 @@ export const skillImages = new Map<SkillIds, string>()
   .set(SkillIds.webpack, webpack.src)
   .set(SkillIds.vite, vite.src)
   .set(SkillIds.jira, jira.src)
-  .set(SkillIds.expo, expo.src);
+  .set(SkillIds.expo, expo.src)
+  .set(SkillIds.antd, antd.src)
+  .set(SkillIds.rtl, rtl.src);

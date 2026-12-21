@@ -4,6 +4,7 @@ export const enum WorkIds {
   iTechArtGroup = "iTechArtGroup",
   pbv = "pbv",
   sl = "securityLab",
+  idt = "idt",
 }
 
 export const DEFAULT_DETAIL_PAGE = 1;

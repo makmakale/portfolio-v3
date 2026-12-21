@@ -14,11 +14,9 @@ const DownloadButtonAnimation = dynamic(
 );
 
 export default function FooterDownloadBtn() {
-  if (!process.env.NEXT_PUBLIC_RESUME_LINK) return null;
-
   return (
     <Link
-      href={process.env.NEXT_PUBLIC_RESUME_LINK}
+      href={'https://drive.google.com/file/d/1pb1it7c37S5KFRzOScad-0LrZs7GrzIi/view?usp=sharing'}
       target="_blank"
       rel="noopener noreferrer"
       className="relative w-[3.84rem] h-[1.01rem] group"
