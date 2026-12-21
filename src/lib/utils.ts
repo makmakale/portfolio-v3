@@ -1,6 +1,6 @@
 import { type ClassValue, clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
-import { Variants } from "framer-motion";
+import type { Variants } from "motion/react";
 import {
   differenceInCalendarMonths,
   differenceInYears,

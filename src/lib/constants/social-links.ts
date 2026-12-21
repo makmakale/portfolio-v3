@@ -1,12 +1,7 @@
 import { IconType } from "react-icons";
 
 // icons
-import {
-  FaDiscord,
-  FaGithub,
-  FaLinkedinIn,
-  FaTelegramPlane,
-} from "react-icons/fa";
+import { FaGithub, FaLinkedinIn, FaTelegramPlane } from "react-icons/fa";
 import { FaViber } from "react-icons/fa6";
 import { SiGmail } from "react-icons/si";
 
